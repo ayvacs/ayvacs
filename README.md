@@ -4,7 +4,7 @@ i'm proudly a student at the <a href="https://www.uoguelph.ca/about">University 
 
 my work is human-first and accessible, always. outside of my work, i'm an avid photographer, writer, painter, and fan of classic mythology.
 
-check out my blog and published work at <a href="https://ave.is-a.dev/blog">ave.is-a.dev</a>
+check out my blog and published work at <a href="https://ayvacs.com/blog">ayvacs.com</a>
 
 <hr>
 
@@ -78,6 +78,6 @@ check out my blog and published work at <a href="https://ave.is-a.dev/blog">ave.
 
 <b>find me</b>
 
-<a href="https://ave.is-a.dev">ave.is-a.dev</a>
+<a href="https://ayvacs.com">ayvacs.com</a>
 ·
 <a href="https://linkedin.com/in/dpecak">linkedin.com/in/dpecak</a>
