@@ -56,7 +56,8 @@ check out my blog and published work at <a href="https://ayvacs.com/blog">ayvacs
                 src="https://media.licdn.com/dms/image/v2/D4E0BAQGv3cqOuUMY7g/company-logo_200_200/B4EZmhegXHGcAM-/0/1759350753990/google_logo?e=1797465600&v=beta&t=cZa094YiI0xdTw91SX7ZUj_cOcdeydzL0FLYPaHKIxQ">
         </td>
         <td>
-            <b>Responsible AI Certification</b>
+            <b><a
+                href="https://www.skills.google/public_profiles/052572c9-4d29-4c57-b860-993f18c0d3e0/badges/25117734">Responsible AI Certificate</a></b>
             <p>google • 2026</p>
         </td>
     </tr>
@@ -68,7 +69,8 @@ check out my blog and published work at <a href="https://ayvacs.com/blog">ayvacs
                 src="https://media.licdn.com/dms/image/v2/D4E0BAQFMhKgeR7EYAg/company-logo_100_100/company-logo_100_100/0/1719256989269/anthropicresearch_logo?e=1797465600&v=beta&t=a0ES5tYNywOVoSURGer8leLHVADw0mNiJLb78A8V12g">
         </td>
         <td>
-            <b>AI Fluency Framework & Foundations</b>
+            <b><a
+                href="https://academy.claude.com/verify/009158e8e8002fe9c181ea0138baef17">AI Fluency Framework & Foundations</a></b>
             <p>anthropic • 2026</p>
         </td>
     </tr>
