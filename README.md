@@ -20,8 +20,8 @@ check out my portfolio, blog, and published work at <a href="https://ayvacs.com/
     <tr>
         <td>frontend</td>
         <td><img
-            alt="the logos of: ts, figma, css, html, react"
-            src="https://skillicons.dev/icons?i=ts,figma,css,html,react"></td>
+            alt="the logos of: next.js ts, figma, css, html, react"
+            src="https://skillicons.dev/icons?i=next,ts,figma,css,html,react"></td>
     </tr>
     <tr>
         <td>tools</td>
