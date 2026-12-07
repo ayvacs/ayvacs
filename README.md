@@ -14,8 +14,8 @@ check out my portfolio, blog, and published work at <a href="https://ayvacs.com/
     <tr>
         <td>backend</td>
         <td><img
-            alt="the logos of: gradle, java, c, nodejs, discordjs"
-            src="https://skillicons.dev/icons?i=gradle,java,c,nodejs,discordjs"></td>
+            alt="the logos of: maven, java, c, nodejs, discordjs"
+            src="https://skillicons.dev/icons?i=maven,java,c,nodejs,discordjs"></td>
     </tr>
     <tr>
         <td>frontend</td>
